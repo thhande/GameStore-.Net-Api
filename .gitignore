@@ -1,0 +1,52 @@
+## Thư mục build và output của .NET
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Re]leasePublic/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+
+## Thư viện và gói phụ thuộc (NuGet)
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+artifacts/
+pkgs/
+
+## Cấu hình cá nhân và môi trường (QUAN TRỌNG: Bảo mật dữ liệu nhạy cảm)
+appsettings.Development.json
+*.user
+*.userosscache
+*.sln.docstates
+.env
+.env.*
+usersecrets.json
+
+## VS Code (Bỏ qua cấu hình cá nhân, giữ lại danh sách extensions khuyên dùng nếu có)
+.vscode/
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+## Visual Studio (Nếu sau này bạn hoặc đồng đội có mở bằng VS Studio)
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Thư mục Frontend (Nếu dự án ASP.NET của bạn có dùng kèm Angular/React/Vue hoặc SPA)
+node_modules/
+/wwwroot/lib/
+dist/
+
+## Hệ điều hành (File rác của Windows/Mac)
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
